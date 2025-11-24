@@ -2,7 +2,8 @@
 Good location has: 
 1. Good reception
 2. Low sun exposure
-3. Can drain
+3. Has drainage
+4. 
 
 # Attach hose
 # Powering the Control Node

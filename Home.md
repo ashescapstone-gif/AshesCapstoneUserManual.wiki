@@ -13,5 +13,5 @@ features:
 5. online control and monitoring
 
 # ASHES Architecture
-Figure 1 - ASHES Architecture
+Figure 1 - ASHES Architecture : Sensor nodes far away, Homebase
 

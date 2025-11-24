@@ -1,5 +1,6 @@
 # Identify mounting options
 # Attach hose
-# Attach USB-C power supply
+# Powering the Control Node
+Attach Type-C supply
 # Connect through internet
 # Test water flow control

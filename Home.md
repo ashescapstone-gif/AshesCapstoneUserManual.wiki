@@ -1,4 +1,5 @@
 # Table Of Contents
+
 [Control Node Setup](https://github.com/ashescapstone-gif/AshesCapstoneUserManual/wiki/Control-Node-Setup)
 # ASHES is... 
 features: 

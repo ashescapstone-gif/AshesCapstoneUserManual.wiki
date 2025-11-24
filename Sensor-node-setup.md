@@ -1,11 +1,15 @@
-Install battery?
+# Install battery
 
-NOMA
-Find suitable mounting position.
-Angle bell down.
-Angle solar panel.
+# NOMA
+## Identify Mounting Locations
+## Mount
+## Angle bell down
+## Angle solar panel
 
-Lean-too
-Find suitable mounting location
+# Lean-too
+## Identify Mounting Locations
+## Mount
 
-Observe transmissions from the web interface
+# Verify operation and signal strength
+Reference to web-interface 
+What is a good value?

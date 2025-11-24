@@ -1,5 +1,5 @@
 # Table Of Contents
-[text](url)
+[Control Node Setup](https://github.com/ashescapstone-gif/AshesCapstoneUserManual/wiki/Control-Node-Setup)
 # ASHES is... 
 features: 
 1. Inline with sprinklers 

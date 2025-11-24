@@ -1,7 +1,10 @@
+About this manual
+
 # Table Of Contents
 
 [Control Node Setup](https://github.com/ashescapstone-gif/AshesCapstoneUserManual/wiki/Control-Node-Setup)
 # ASHES is... 
+ASHES... is fluff...
 features: 
 1. Inline with sprinklers 
 2. non-technical use self 
@@ -11,5 +14,4 @@ features:
 
 # ASHES Architecture
 Figure 1 - ASHES Architecture
-
 

@@ -10,7 +10,7 @@ The ideal location will have:
 6. Within 10 feet of a 120V receptacle, or GFCI extension cable.
 
 # Attach hose
-The device's solenoid comes from the factory with 1/2" (National Pipe Thread) NPT male fitting. 
+The device's solenoid comes from the factory with 1/2" British Standard Pipe Parallel (BSPP or G) male fitting. 
 This is an extremely popular fitting in North America, and we encourage the use of it.
 Regardless, included on the ASHES device is an adapter for attaching to male 3/4" Garden Hose Thread (GHT) fittings.
 Other adapters to most threads are commonly available for affordable prices. 

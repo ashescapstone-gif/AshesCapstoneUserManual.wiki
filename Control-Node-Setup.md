@@ -22,9 +22,20 @@ The control node has been designed to operate with any USB power pack featuring 
 Do we mention the INUI pass through oops?
 
 # Connect through internet
-how do we do this?
-2.4GHz only.
-Build firmware? Not ideal...
+ASHES equipment only operates over 2.4GHz Wi-Fi networks.
+
+Found Wi-Fi manager. Shared to tait. Agreed on implementation either into home base or external demo setup.
+
+When user button is pressed in the AP sequence:
+Within five seconds: two short presses and one long press until the window expires.
+The Control Node will enter into config mode, where the user can enter their network credentials.
+The Control Node can remember up to five Wi-Fi networks, adding more will overwrite the oldest credential.
+The Control Node will attempt to reconnect to known networks every ? minutes.
+Network conditions, and online time are viewable from the website.
+
+
+https://github.com/tzapu/WiFiManager
+
 Cycle power, press button. Ideal.
 # Test water flow control
 Test the devices operation weekly by following the steps in (use of ashes, manual activation methods)

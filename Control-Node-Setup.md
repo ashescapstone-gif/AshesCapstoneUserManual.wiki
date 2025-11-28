@@ -10,7 +10,14 @@ The ideal location will have:
 6. Within 10 feet of a 120V receptacle, or GFCI extension cable.
 
 # Attach hose
+The device's solenoid comes from the factory with 1/2" (National Pipe Thread) NPT male fitting. 
+This is an extremely popular fitting in North America, and we encourage the use of it.
+Regardless, included on the ASHES device is an adapter for attaching to male 3/4" Garden Hose Thread (GHT) fittings.
+Other adapters to most threads are commonly available for affordable prices. 
+
 # Powering the Control Node
-Attach Type-C supply
+Powering the control Node is as simple as attaching the Type-C supply to the power shown in (technical, Assembly Breakdown)
 # Connect through internet
+how do we do this?
 # Test water flow control
+Test the devices operation weekly by following the steps in (use of ashes, manual activation methods)

@@ -1,6 +1,8 @@
 # Manual activation
-- Button located on the sensor
-
+## Physical
+Button located on the sensor
+## Online
+Webinterface
 # Automatic activation
 - Runs none stop
 - adjustable trims

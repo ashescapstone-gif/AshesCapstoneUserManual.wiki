@@ -23,5 +23,8 @@ Do we mention the INUI pass through oops?
 
 # Connect through internet
 how do we do this?
+2.4GHz only.
+Build firmware? Not ideal...
+Cycle power, press button. Ideal.
 # Test water flow control
 Test the devices operation weekly by following the steps in (use of ashes, manual activation methods)

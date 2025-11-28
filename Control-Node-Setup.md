@@ -17,6 +17,10 @@ Other adapters to most threads are commonly available for affordable prices.
 
 # Powering the Control Node
 Powering the control Node is as simple as attaching the Type-C supply to the power shown in (technical, Assembly Breakdown)
+The control node has been designed to operate with any USB power pack featuring two ports. We strongly encourage packs utilizing USB 2.1 Type-C, without power delivery features; as the negoation that occurs with those features ma cause unforeseen issues.
+
+Do we mention the INUI pass through oops?
+
 # Connect through internet
 how do we do this?
 # Test water flow control

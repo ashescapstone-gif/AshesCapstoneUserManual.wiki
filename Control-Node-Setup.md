@@ -33,9 +33,6 @@ The Control Node can remember up to five Wi-Fi networks, adding more will overwr
 The Control Node will attempt to reconnect to known networks every ? minutes.
 Network conditions, and online time are viewable from the website.
 
-
 https://github.com/tzapu/WiFiManager
-
-Cycle power, press button. Ideal.
 # Test water flow control
 Test the devices operation weekly by following the steps in (use of ashes, manual activation methods)

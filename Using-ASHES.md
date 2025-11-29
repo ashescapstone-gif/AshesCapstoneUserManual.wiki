@@ -10,7 +10,12 @@ Web interface button.
 - Adjustable trims
 
 # Web interface
-- how to access
+## Signup
+Go to ashes.ca/login
+either create an account or login to your existing one
+## Control
+Press the button to activate the sprinkler system. 
+
 - website content
 - user controls
 

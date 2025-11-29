@@ -20,6 +20,10 @@ Press the button to activate the sprinkler system.
 - user controls
 
 # Interpreting the collected data
+## Recent Sensor Data
+The most recently received system data is displayed at Ashes.ca/Recent
+These snapshots help quickly verify the system 
+
 Online time: the percentage of Control Nodes uploads that were received.
 ideally 100%, if less consider relocating to a location with a stronger network.
 

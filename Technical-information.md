@@ -11,3 +11,5 @@ Meaning, the enclosure will prevent intrusion of solid objects greater than 2.5m
 
 # Firmware
 # Software
+
+damage from solar panel caused by no battery to sink current
